@@ -3,7 +3,13 @@
   "items": [
     "techreborn:solid_fuel_generator",
     "techreborn:electric_furnace",
-    "techreborn:copper_cable"
+    "techreborn:grinder",
+    "techreborn:copper_cable",
+    "techreborn:red_cell_battery",
+    "techreborn:wrench",
+    "techreborn:wood_plate",
+    "techreborn:overclocker_upgrade",
+    "techreborn:coal_dust"
   ],
   "title": "itemGroup.techreborn.item_group"
 }

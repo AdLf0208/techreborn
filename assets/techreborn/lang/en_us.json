@@ -1,6 +1,14 @@
 {
   "block.techreborn.copper_cable": "Copper Cable",
   "block.techreborn.electric_furnace": "Electric Furnace",
+  "block.techreborn.grinder": "Grinder",
   "block.techreborn.solid_fuel_generator": "Generator",
+  "death.attack.electric_shock": "%s was electrocuted",
+  "death.attack.electric_shock.player": "%s was electrocuted trying to outrun %s",
+  "item.techreborn.coal_dust": "Coal Dust",
+  "item.techreborn.red_cell_battery": "Red Cell Battery",
+  "item.techreborn.overclocker_upgrade": "Overclocker Upgrade",
+  "item.techreborn.wood_plate": "Wooden Plate",
+  "item.techreborn.wrench": "Wrench",
   "itemGroup.techreborn.item_group": "Tech Reborn"
 }

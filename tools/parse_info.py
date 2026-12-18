@@ -29,6 +29,14 @@ FIELDS = (
     "input",
     "output",
     "time",
+    "shock",
+    "battery",
+    "redstone",
+    "slots",
+    "covered",
+    "upgrades",
+    "speed",
+    "power",
 )
 
 PATTERN = re.compile(
@@ -38,7 +46,10 @@ PATTERN = re.compile(
     r"burn=(?P<burn>-?\d+)/(?P<burn_total>-?\d+) "
     r"cook=(?P<cook>-?\d+)/(?P<cook_total>-?\d+) "
     r"in=(?P<input>\S+) out=(?P<output>\S+)"
-    r"(?: t=(?P<time>\d+))?$"
+    r"(?: t=(?P<time>\d+))?(?: shock=(?P<shock>\d+))?"
+    r"(?: battery=(?P<battery>\S+))?(?: redstone=(?P<redstone>\S+))?"
+    r"(?: slots=(?P<slots>\S+))?(?: covered=(?P<covered>\w+))?"
+    r"(?: upg=(?P<upgrades>\d+) speed=(?P<speed>[\d.]+) power=(?P<power>[\d.]+))?$"
 )
 
 
